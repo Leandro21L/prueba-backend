@@ -231,27 +231,6 @@ src/main/java/co/edu/uptc/pruebatecnica/
 - **Lombok**
 - **Maven**
 
-## ❗ Solución de Problemas
-
-### Error: "Access denied for user"
-- Verifica las credenciales en `application.properties`
-- Asegúrate de que el usuario MySQL tenga permisos
-
-### Error: "Table 'atm_db.users' doesn't exist"
-- Ejecuta el script SQL de creación de tablas
-- Verifica que `spring.jpa.hibernate.ddl-auto=update`
-
-### Puerto 8080 ya en uso
-```bash
-# Cambiar el puerto en application.properties
-server.port=8081
-```
-
-### La aplicación no compila
-```bash
-mvn clean install -U
-```
-
 ## 📝 Notas Adicionales
 
 - El sistema usa **Hibernate** como ORM
@@ -267,11 +246,7 @@ Si encuentras algún problema durante la instalación o ejecución, verifica:
 
 1. ✅ Java 17+ instalado
 2. ✅ MySQL corriendo (`systemctl status mysql` o `brew services list`)
-3. ✅ Base de datos `atm_db` creada
+3. ✅ Base de datos `prueba_tecnica` creada
 4. ✅ Tablas creadas con el script SQL
 5. ✅ Credenciales correctas en `application.properties`
 6. ✅ Puerto 8080 disponible
-
----
-
-**Desarrollado con ❤️ usando Spring Boot**
