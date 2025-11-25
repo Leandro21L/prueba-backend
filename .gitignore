@@ -1,0 +1,96 @@
+### Maven ###
+target/
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/timing.properties
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+
+### IDEs ###
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Eclipse / STS
+.project
+.classpath
+.settings/
+.apt_generated
+.factorypath
+.springBeans
+.sts4-cache
+bin/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# VSCode
+.vscode/
+
+### Logs ###
+*.log
+
+### Java ###
+*.class
+*.ctxt
+*.tmp
+*.bak
+*.swp
+*.jar
+*.war
+*.ear
+
+# Crash logs
+hs_err_pid*
+replay_pid*
+
+### OS files ###
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+### Archives ###
+*.zip
+*.tar.gz
+*.rar
+
+### Databases (H2, SQLite, etc.) ###
+*.db
+*.h2.db
+
+### Application configs (si contienen credenciales sensibles) ###
+# src/main/resources/application.properties
+# src/main/resources/application-*.properties
+
+### JRebel ###
+rebel.xml
+
+### Code coverage ###
+*.exec
+*.jacoco
+
+### Others ###
+local.properties
